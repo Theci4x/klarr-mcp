@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "klarr": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://www.klarr.net/mcp"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "klarr": {
+      "type": "http",
+      "url": "https://www.klarr.net/mcp"
+    }
+  }
+}
